@@ -1,0 +1,8 @@
+
+{
+  "name": "ParkMaster B2B SaaS",
+  "description": "Uma plataforma SaaS B2B completa para gestão de múltiplos pátios de estacionamento, com personalização total de marca e portal de suporte técnico integrado.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
