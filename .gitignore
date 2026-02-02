@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Builds
+/dist/
+/build/
+/.parcel-cache/
+/.cache/
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage
+coverage/
+
+# Uploads runtime (keep gitkeep only)
+uploads/*.log
+uploads/**/*.tmp
